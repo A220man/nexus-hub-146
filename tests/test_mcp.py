@@ -17,6 +17,9 @@ def test_mcp_capabilities_endpoint():
     assert "skills" in data
     assert len(data["skills"]) > 0
     assert data["skills"][0]["id"] == "mcp_skill_registry"
+    # Verify second skill exists
+    assert len(data["skills"]) > 1
+    assert data["skills"][1]["id"] == "skill_catalog"
 
 
 def test_root_endpoint():

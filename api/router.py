@@ -23,6 +23,12 @@ async def mcp_capabilities():
                 "description": "List available agent capabilities",
                 "tags": ["registry", "mcp"],
             },
+            {
+                "id": "skill_catalog",
+                "name": "Skill Catalog",
+                "description": "Discover and search available agent skills",
+                "tags": ["catalog", "discovery"],
+            },
         ],
     }
     return capabilities
